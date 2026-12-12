@@ -42,8 +42,8 @@ static led_strip_handle_t led_strip;
 #define LID_OPEN_DELTA_THRESHOLD    45           // 開蓋亮度變化門檻 (比初始基準更亮超過 600 觸發)
 
 /* ================= Wi-Fi 固定設定 ================= */
-#define ROUTER_SSID                 
-#define ROUTER_PASSWORD             
+#define ROUTER_SSID   "YOUR_SSID"
+#define ROUTER_PASSWORD  "YOUR_WIFI_PASSWORD"           
 
 /* ================= 全域狀態變數 ================= */
 static volatile bool g_is_someone_in_room = false;
